@@ -38,6 +38,4 @@ This was made with the executable version 1.0.0.188 (md5: 5D084D4367688490CB2FC2
 
 ## Credits
 
-ThirteenAG - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) and [IniReader](https://github.com/ThirteenAG/IniReader)
-
 thelink2012 - [injector](https://github.com/thelink2012/injector)
